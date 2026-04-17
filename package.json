@@ -1,0 +1,32 @@
+{
+  "name": "farabikids",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/server.ts",
+    "build": "payload build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@payloadcms/bundler-webpack": "^1.0.7",
+    "@payloadcms/db-postgres": "^0.8.10",
+    "@payloadcms/richtext-slate": "^1.5.2",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
+    "payload": "^2.32.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0",
+    "nodemon": "^3.1.14"
+  },
+  "overrides": {
+    "graphql": "16.8.1"
+  }
+}
